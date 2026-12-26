@@ -13,7 +13,7 @@
   const ic = (n, w = 2) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
   const eur = p => p.toLocaleString('fr-FR', { minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }) + ' €';
   const main = $('main'), dlg = $('dialog'), art = $('article');
-  const styles = ['Tous', 'Techno', 'Trance', 'Hardcore', 'Bass', 'Électro', 'EDM', 'House', 'Disco'];
+  const styles = ['Tous', 'Techno', 'Acid', 'Drum & bass', 'Trance', 'Hardcore', 'Bass', 'Électro', 'EDM', 'House', 'Disco'];
   const F = { style: 'Tous', max: 100, order: 'heavy' };
   let id = PARTIES[0].id, paused = false, busy = false, msg = '', S = {}, wheelAt = 0, y0 = 0;
 

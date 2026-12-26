@@ -131,6 +131,56 @@ const PARTIES = [
   "webp": false
  },
  {
+  "id": 160,
+  "name": "Psychedelight Phantasm",
+  "club": "La Péniche Cinéma",
+  "arr": 19,
+  "time": "0h – 12h",
+  "price": 11.29,
+  "genre": "Acid techno · Acid tekno · Psytrance",
+  "theme": "Psytrance puis after acid",
+  "desc": "StereOrganic installe douze heures de fête sur le canal de l’Ourcq. Psytrance de minuit à 7h avec Otezuka, Zenalba, Kinokosan, Alix, K0uci et Auri0n en live. Puis after acid, hard techno et tribe jusqu’à midi avec DRIVR, Li Nata, Killoverjoy, DJ Épicurien et DeadMan. Les billets les moins chers sont limités à l’after ou aux abonnés Shotgun ; la nuit complète est à 15 ou 18 € hors frais.",
+  "mix": [
+   [
+    "DJ Épicurien — Acidcore × HRD303-5 (mashup)",
+    "https://soundcloud.com/alexis-hawkridger-curien/matchup-mix-acidcore-kresikore",
+    "soundcloud"
+   ],
+   [
+    "K0uci — Fracture Mentale",
+    "https://soundcloud.com/k0uci/frcture-mentale",
+    "soundcloud"
+   ],
+   [
+    "DRIVR — Black Friday",
+    "https://soundcloud.com/drivr-music/black-friday",
+    "soundcloud"
+   ],
+   [
+    "Li Nata — Butterfly",
+    "https://soundcloud.com/linatamusic/julie-set",
+    "soundcloud"
+   ],
+   [
+    "DeadMan — Manifestive",
+    "https://soundcloud.com/quiosk/manifestive-deadman",
+    "soundcloud"
+   ],
+   [
+    "Otezuka — Psychedelight Halloween (Paris, 2025)",
+    "https://soundcloud.com/otezuka/psychedelight-halloween-31102025",
+    "soundcloud"
+   ]
+  ],
+  "vid": "",
+  "url": "https://shotgun.live/fr/events/psychedelight-phantasm",
+  "address": "59 boulevard Macdonald",
+  "town": "",
+  "listen": "DRIVR, Li Nata, DJ Épicurien et DeadMan jouent l’after acid. K0uci et Otezuka jouent la nuit psytrance. Voici leurs sets publiés.",
+  "poster": true,
+  "webp": true
+ },
+ {
   "id": 6,
   "name": "Fluid NYE",
   "club": "Mia Mao",
