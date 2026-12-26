@@ -928,50 +928,6 @@
    "at": 0.4,
    "link": "https://soundcloud.com/thundersamurai/amalte-free-dl"
   }
- ],
- "Psychedelight Phantasm": [
-  {
-   "title": "Acidcore × HRD303-5 (mashup)",
-   "artist": "DJ Épicurien",
-   "sc": "https://soundcloud.com/alexis-hawkridger-curien/matchup-mix-acidcore-kresikore",
-   "at": 0.35,
-   "link": "https://soundcloud.com/alexis-hawkridger-curien/matchup-mix-acidcore-kresikore"
-  },
-  {
-   "title": "Fracture Mentale",
-   "artist": "K0uci",
-   "sc": "https://soundcloud.com/k0uci/frcture-mentale",
-   "at": 0.4,
-   "link": "https://soundcloud.com/k0uci/frcture-mentale"
-  },
-  {
-   "title": "Black Friday",
-   "artist": "DRIVR",
-   "sc": "https://soundcloud.com/drivr-music/black-friday",
-   "at": 0.45,
-   "link": "https://soundcloud.com/drivr-music/black-friday"
-  },
-  {
-   "title": "Butterfly",
-   "artist": "Li Nata",
-   "sc": "https://soundcloud.com/linatamusic/julie-set",
-   "at": 0.5,
-   "link": "https://soundcloud.com/linatamusic/julie-set"
-  },
-  {
-   "title": "Manifestive",
-   "artist": "DeadMan",
-   "sc": "https://soundcloud.com/quiosk/manifestive-deadman",
-   "at": 0.4,
-   "link": "https://soundcloud.com/quiosk/manifestive-deadman"
-  },
-  {
-   "title": "Psychedelight Halloween (Paris, 2025)",
-   "artist": "Otezuka",
-   "sc": "https://soundcloud.com/otezuka/psychedelight-halloween-31102025",
-   "at": 0.45,
-   "link": "https://soundcloud.com/otezuka/psychedelight-halloween-31102025"
-  }
  ]
 };
   const CLIP = 13, SCLIP = 16, FADE = 1.6;
