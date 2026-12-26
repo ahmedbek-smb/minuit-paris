@@ -489,25 +489,18 @@
  ],
  "GRÜV NYE": [
   {
-   "title": "Take One Higher",
-   "artist": "Elli Acula",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/3c/7b/ce3c7b7f-5c0d-d8d9-59e7-a5f0d00f8197/mzaf_14519716738593719827.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/take-one-higher/6771282021?i=6771282038&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/35/28/dc/3528dcce-c3fa-4000-0fac-10c009104fc4/820233005876.jpg/100x100bb.jpg"
-  },
-  {
-   "title": "Lolytrance (Pluck Version)",
-   "artist": "Antigone",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dd/94/f1/dd94f193-449b-b85b-c6b6-d1546df68d20/mzaf_10166318498704135411.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/lolytrance-pluck-version/1596341668?i=1596342099&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/38/60/87/3860879e-ff51-5db0-5e93-41d42af8cb00/196292921410.jpg/100x100bb.jpg"
-  },
-  {
-   "title": "GENTLY COMES",
+   "title": "IJWD (Groovecore Edit)",
    "artist": "RUIZ OSC1",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9b/9a/ab/9b9aab5a-c18c-9c1c-b088-2d6e58901366/mzaf_10632431424172648115.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/gently-comes/1848128839?i=1848128856&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/a2/2f/b2a22f0f-0481-e4bf-4fe6-3e881a660640/cover.jpg/100x100bb.jpg"
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/ec/38/41ec3829-e20a-7797-0207-2eb109356445/mzaf_7453945901589550365.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/ijwd-groovecore-edit/1769250120?i=1769250751&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/2d/7e/e82d7e8c-8280-40bf-b309-89c71287bf83/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Without You (Chris Liebing Remix)",
+   "artist": "Elli Acula",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/5c/7d/5f5c7d4d-83c7-ac82-7279-b0176148829b/mzaf_13790953561940745907.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/without-you-chris-liebing-remix/6839156302?i=6839156305&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/aa/72/9aaa7265-811a-8eb1-ab1b-66833fc793b1/cover.jpg/100x100bb.jpg"
   },
   {
    "title": "Bloodsucker",
@@ -517,18 +510,25 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/72/b0/9772b021-3efd-fc03-bf85-23591e0a130a/cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "Cut You Open (Johannes Schuster Remix)",
-   "artist": "Alex Nantaya",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/84/60/75846087-5b4e-1e5e-f52a-d8420bcd288f/mzaf_1330094862050279933.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/cut-you-open-johannes-schuster-remix/1842878553?i=1842878952&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b6/26/54/b626548c-409b-6298-6e70-094116178806/cover.jpg/100x100bb.jpg"
+   "title": "Satu Lagi",
+   "artist": "Antigone",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/23/e6/5323e682-930f-a67f-0a6f-e5695fdece88/mzaf_7750296350688323710.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/satu-lagi/6831712637?i=6831712646&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/73/fe/5273fee6-2865-a5a0-e30f-3002d6e4f4a9/cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "Violet",
-   "artist": "Elli Acula",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/fa/4b/9dfa4b6a-0550-ff09-6e5a-29b97d3bb7ab/mzaf_8730686424808182727.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/violet/6786315358?i=6786315557&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/5a/f4/265af41a-abe9-6b97-81eb-e9a7fd19e761/820233841788.jpg/100x100bb.jpg"
+   "title": "Higher",
+   "artist": "Alex Nantaya",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/71/97/d3719773-7896-b4f7-cc3e-ce4ed80fefeb/mzaf_9343822910679024824.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/higher/6775551444?i=6775552075&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/4c/0c/8f4c0c4e-6016-09f7-f71d-2aa49ea5683c/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Old Michigan",
+   "artist": "RUIZ OSC1",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/05/b0/4e05b02d-0231-aaa8-6f49-2ead96296e18/mzaf_11293724960628503960.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/old-michigan/6828845083?i=6828845087&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/b5/97/1db59723-3c76-f458-8f85-f184f5729286/885288867053.jpg/100x100bb.jpg"
   }
  ],
  "Fluid NYE": [

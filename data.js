@@ -131,6 +131,46 @@ const PARTIES = [
   "webp": false
  },
  {
+  "id": 8,
+  "name": "GRÜV NYE",
+  "club": "Dojo de Paris",
+  "arr": 14,
+  "time": "23h – 9h",
+  "price": 17.99,
+  "genre": "Techno · Hardgroove",
+  "theme": "After 4h–9h · nuit épuisée",
+  "desc": "RUIZ OSC1 signe la programmation, avec Elli Acula, Antigone, Kaltblume et Alex Nantaya. La nuit complète est épuisée : il reste la liste d’attente dans l’appli Shotgun, ou les billets after de 4h à 9h, dès 17,99 € (relevé le 27 décembre).",
+  "address": "21 avenue de la Porte de Châtillon",
+  "vid": "bM9a-_LjQCo",
+  "url": "https://shotgun.live/fr/events/gruv-nye-2026",
+  "mix": [
+   [
+    "Elli Acula b2b ANNĒ | Techno DJ Set | SECTION. x Glitch Festival | 2026",
+    "https://www.youtube.com/watch?v=5JQVo7SeNa4",
+    "youtube"
+   ],
+   [
+    "RUIZ OSC1 | Techno DJ Set | SECTION. | August 2025",
+    "https://www.youtube.com/watch?v=hgjwSwmLF44",
+    "youtube"
+   ],
+   [
+    "Antigone (DJ set) | Rinse France",
+    "https://www.youtube.com/watch?v=EUzKuIVmACg",
+    "youtube"
+   ],
+   [
+    "Kaltblume — Live From Paris — 60 Min DJ Set",
+    "https://www.youtube.com/watch?v=Kzx-n9ssvgA",
+    "youtube"
+   ]
+  ],
+  "town": "",
+  "listen": "De RUIZ OSC1 à Kaltblume, quatre artistes du Dojo. Elli Acula est ici en duo avec ANNĒ.",
+  "poster": false,
+  "webp": true
+ },
+ {
   "id": 6,
   "name": "Fluid NYE",
   "club": "Mia Mao",
@@ -282,46 +322,6 @@ const PARTIES = [
   ],
   "town": "",
   "listen": "CH4i et Aesthetic Bitch sont à l’affiche. Voici leurs sets.",
-  "poster": false,
-  "webp": true
- },
- {
-  "id": 8,
-  "name": "GRÜV NYE",
-  "club": "Dojo de Paris",
-  "arr": 14,
-  "time": "23h – 9h",
-  "price": 31,
-  "genre": "Techno · Hardgroove",
-  "theme": "Curated by RUIZ OSC1",
-  "desc": "Elli Acula, Antigone, RUIZ OSC1, Kaltblume et Alex Nantaya. Le tarif d’environ 18 € concerne seulement l’after de 4h à 9h.",
-  "address": "21 avenue de la Porte de Châtillon",
-  "vid": "bM9a-_LjQCo",
-  "url": "https://shotgun.live/fr/events/gruv-nye-2026",
-  "mix": [
-   [
-    "Elli Acula b2b ANNĒ | Techno DJ Set | SECTION. x Glitch Festival | 2026",
-    "https://www.youtube.com/watch?v=5JQVo7SeNa4",
-    "youtube"
-   ],
-   [
-    "RUIZ OSC1 | Techno DJ Set | SECTION. | August 2025",
-    "https://www.youtube.com/watch?v=hgjwSwmLF44",
-    "youtube"
-   ],
-   [
-    "Antigone (DJ set) | Rinse France",
-    "https://www.youtube.com/watch?v=EUzKuIVmACg",
-    "youtube"
-   ],
-   [
-    "Kaltblume — Live From Paris — 60 Min DJ Set",
-    "https://www.youtube.com/watch?v=Kzx-n9ssvgA",
-    "youtube"
-   ]
-  ],
-  "town": "",
-  "listen": "De RUIZ OSC1 à Kaltblume, quatre artistes du Dojo. Elli Acula est ici en duo avec ANNĒ.",
   "poster": false,
   "webp": true
  },
