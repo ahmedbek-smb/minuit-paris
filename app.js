@@ -18,7 +18,10 @@
   let id = PARTIES[0].id, paused = false, busy = false, msg = '', S = {}, wheelAt = 0, y0 = 0;
 
   const where = p => p.town || `Paris ${p.arr}${p.arr === 1 ? 'ᵉʳ' : 'ᵉ'}`;
-  const byVote = (a, b) => (S[b.id]?.avg ?? -1) - (S[a.id]?.avg ?? -1) || (S[b.id]?.n || 0) - (S[a.id]?.n || 0);
+  // La moyenne d'une soirée reste cachée tant qu'on ne l'a pas notée : l'ordre ne doit rien révéler non plus.
+  const known = p => S[p.id]?.mine != null ? S[p.id] : null;
+  const byVote = (a, b) => (known(b)?.avg ?? -1) - (known(a)?.avg ?? -1) || (known(b)?.n || 0) - (known(a)?.n || 0);
+  const votes = n => n ? n + ' vote' + (n > 1 ? 's' : '') : 'Aucun vote';
   const list = () => {
     const l = PARTIES.filter(p => p.price <= F.max && (F.style === 'Tous' || p.genre.toLowerCase().includes(F.style.toLowerCase())));
     return F.order === 'prix' ? l.sort((a, b) => a.price - b.price) : F.order === 'votes' ? l.sort(byVote) : l;
@@ -52,9 +55,9 @@
   }
   function rate() {
     const v = S[id], m = v?.mine, box = $('.rate', main);
-    box.innerHTML = `<div class="title"><b>Ta note</b><span>${v ? `${v.avg.toFixed(1).replace('.', ',')} / 5 · ${v.n} vote${v.n > 1 ? 's' : ''}` : Votes.ready ? 'Aucun vote' : 'Chargement…'}</span></div>
+    box.innerHTML = `<div class="title"><b>Ta note</b><span>${v ? (m != null ? v.avg.toFixed(1).replace('.', ',') + ' / 5 · ' : '') + votes(v.n) : Votes.ready ? 'Aucun vote' : 'Chargement…'}</span></div>
       <div class="stars">${[0, 1, 2, 3, 4, 5].map(n => `<button data-v="${n}" aria-label="${n} sur 5" aria-pressed="${m === n}" ${busy ? 'disabled' : ''}>${n ? ic('star').replace('fill="none"', `fill="${(m ?? 0) >= n ? 'currentColor' : 'none'}"`) : '0'}</button>`).join('')}</div>
-      <div class="feedback" aria-live="polite"><span>${msg || (busy ? 'Enregistrement…' : m == null ? 'Glisse vers le haut pour la suite' : `Ta note · ${m}/5`)}</span>${m != null ? '<button data-v="">Retirer</button>' : ''}</div>`;
+      <div class="feedback" aria-live="polite"><span>${msg || (busy ? 'Enregistrement…' : m == null ? 'Vote pour voir la moyenne' : `Ta note · ${m}/5`)}</span>${m != null ? '<button data-v="">Retirer</button>' : ''}</div>`;
   }
   function play() {
     const v = $('video', main); let r = $('.resume', main);
@@ -83,8 +86,8 @@
     art.innerHTML = `<div class="title"><h2>${title}</h2><button class="circle" data-a="close" aria-label="Fermer">${ic('x')}</button></div>${html}`;
     if (!dlg.open) dlg.showModal(); art.parentNode.scrollTop = 0; play();
   }
-  const rank = () => open('Classement', `<p>Moyenne sur 5, puis nombre de votes. Un vote modifiable par navigateur et par soirée. Les notes sont anonymes et publiques.</p>` + [...PARTIES].sort(byVote).map((p, i) => {
-    const v = S[p.id]; return `<button class="row" data-go="${p.id}"><b>${v ? i + 1 : '–'}</b><div>${esc(p.name)}<small>${esc(p.club)} · ${v?.n || 0} vote${v?.n > 1 ? 's' : ''}</small></div><b>${v ? v.avg.toFixed(1).replace('.', ',') : '—'} ★</b></button>`;
+  const rank = () => open('Classement', `<p>Note une soirée pour découvrir sa moyenne et la voir classée. Un vote modifiable par navigateur et par soirée, anonyme.</p>` + [...PARTIES].sort(byVote).map((p, i) => {
+    const v = known(p); return `<button class="row" data-go="${p.id}"><b>${v ? i + 1 : '–'}</b><div>${esc(p.name)}<small>${esc(p.club)} · ${votes(S[p.id]?.n || 0)}</small></div><b>${v ? v.avg.toFixed(1).replace('.', ',') + ' ★' : 'À noter'}</b></button>`;
   }).join(''));
   const opt = (v, t, c) => `<option value="${v}" ${String(v) === String(c) ? 'selected' : ''}>${t}</option>`;
   const act = {
@@ -92,7 +95,7 @@
     pause: () => { paused = !paused; play(); },
     filtres: () => open('Filtres', `<label>Musique<select data-f="style">${styles.map(s => opt(s, s, F.style)).join('')}</select></label>
       <label>Budget<select data-f="max">${[100, 20, 30, 40].map(n => opt(n, n === 100 ? 'Tous les prix' : n + ' € max', F.max)).join('')}</select></label>
-      <label>Ordre<select data-f="order">${opt('heavy', 'De la plus heavy à la plus house', F.order) + opt('prix', 'Prix croissant', F.order) + opt('votes', 'Mieux notées', F.order)}</select></label>
+      <label>Ordre<select data-f="order">${opt('heavy', 'De la plus heavy à la plus house', F.order) + opt('prix', 'Prix croissant', F.order) + opt('votes', 'Mieux notées (parmi tes votes)', F.order)}</select></label>
       <button class="lime" data-a="apply"></button>`) || seen(),
     apply: () => { if (!list().length) { F.style = 'Tous'; F.max = 100; } dlg.close(); go(list()[0].id); },
     sets: () => { const p = cur(), N = { youtube: 'YouTube', shotgun: 'Shotgun', mixcloud: 'Mixcloud', tsugi: 'Tsugi', soundcloud: 'SoundCloud' };

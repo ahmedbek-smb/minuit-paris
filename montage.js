@@ -946,27 +946,39 @@
   #mtg.scm .t{padding-left:6px}
   #mtg[hidden]{display:none}
   #mtg img{width:46px;height:46px;border-radius:9px;flex:none;background:#222}
+  #mtg .strip{flex:1;min-width:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;touch-action:pan-x}
+  #mtg .strip::-webkit-scrollbar{display:none}
+  #mtg .sl{flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;display:flex;align-items:center;gap:11px}
   #mtg .t{min-width:0;flex:1}
   #mtg .t b,#mtg .t span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
   #mtg .t a{display:inline-block;white-space:nowrap;color:#deff40;font-size:13px;font-weight:700;text-decoration:underline}
-  #mtg button{flex:none;width:44px;height:44px;border-radius:50%;background:#deff40;color:#090909}
-  #mtg .seg{display:flex;gap:3px;margin-top:6px}
-  #mtg .seg i{flex:1;height:3px;border-radius:3px;background:#ffffff45;overflow:hidden}
+  #mtg .snd{flex:none;width:44px;height:44px;border-radius:50%;background:#deff40;color:#090909}
+  #mtg .nav{display:none;flex:none;width:26px;height:44px;color:#fff;font-size:22px}
+  @media (hover:hover) and (pointer:fine){#mtg .nav{display:flex}#mtg .mrow{gap:5px}}
+  #mtg .seg{display:flex;gap:3px;margin-top:2px}
+  #mtg .seg button{flex:1;height:16px;min-width:0}
+  #mtg .seg i{display:block;width:100%;height:3px;border-radius:3px;background:#ffffff45;overflow:hidden}
   #mtg .seg i::after{content:"";display:block;height:100%;width:var(--p,0%);background:#deff40}
   #mtg.none{padding:10px 14px;color:#ddd;font-size:13px}
   @media (max-width:850px) and (orientation:portrait){#mtg{left:5vw;top:126px;width:min(330px,74vw)}}
-  @media (max-height:700px){#mtg .seg{display:none}#mtg img{width:36px;height:36px}#mtg{padding-block:5px}}
+  @media (max-height:700px){#mtg .seg button{height:10px}#mtg img{width:36px;height:36px}#mtg{padding-block:5px}}
   @media (max-height:520px){#mtg{top:92px}}`;
   document.head.append(css);
 
   const box = document.createElement('div');
   box.id = 'mtg'; box.hidden = true;
-  const row = document.createElement('div'), sc = document.createElement('div');
-  row.className = 'mrow'; sc.className = 'sc';
-  box.append(row, sc);
+  const row = document.createElement('div'), seg = document.createElement('div'), sc = document.createElement('div');
+  row.className = 'mrow'; seg.className = 'seg'; sc.className = 'sc';
+  box.append(row, seg, sc);
   document.body.append(box);
   // React gère <main> : le lecteur reste en dehors et bloque ses propres gestes.
   for (const e of ['touchstart', 'touchend', 'wheel']) box.addEventListener(e, x => x.stopPropagation(), { passive: true });
+
+  box.addEventListener('keydown', e => {
+    if (!clips.length || !['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+    e.preventDefault(); e.stopPropagation(); pick((i + (e.key === 'ArrowRight' ? 1 : -1) + clips.length) % clips.length);
+  });
+  addEventListener('resize', () => { if (strip) strip.scrollTo({ left: i * strip.clientWidth, behavior: 'instant' }); });
 
   const mk = () => { const a = new Audio(); a.preload = 'auto'; return a; };
   const A = [mk(), mk()];
@@ -980,25 +992,44 @@
     ? '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M11 5 6 9H3v6h3l5 4zM16 9a5 5 0 0 1 0 6M19 6a9 9 0 0 1 0 12"/></svg>'
     : '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M11 5 6 9H3v6h3l5 4zM22 9l-6 6M16 9l6 6"/></svg>';
 
+  let strip = null, shown = '', settle = 0;
+  const el = (tag, cls, text) => { const x = document.createElement(tag); if (cls) x.className = cls; if (text) x.textContent = text; return x; };
+
+  // Une carte par morceau : on les fait défiler de côté, et celle qui s'arrête au centre joue.
+  function build() {
+    row.replaceChildren(); seg.replaceChildren(); strip = null;
+    if (!clips.length) { row.textContent = 'Pas d’extrait trouvé pour les DJ de cette soirée'; return; }
+    strip = el('div', 'strip'); strip.tabIndex = 0; strip.setAttribute('aria-label', 'Morceaux de la soirée');
+    clips.forEach((c, k) => {
+      const s = el('div', 'sl'), t = el('div', 't'), l = el('a');
+      if (c.art) { const g = new Image(); g.src = c.art; g.alt = ''; s.append(g); }
+      l.target = '_blank'; l.rel = 'noreferrer'; l.href = c.link;
+      t.append(el('b', '', c.title), el('span', '', c.artist), l); s.append(t); strip.append(s);
+      const b = el('button'); b.type = 'button'; b.setAttribute('aria-label', 'Morceau ' + (k + 1) + ' : ' + c.title);
+      b.append(el('i')); b.onclick = () => pick(k); seg.append(b);
+    });
+    strip.addEventListener('scroll', () => {
+      clearTimeout(settle);
+      settle = setTimeout(() => { const k = Math.round(strip.scrollLeft / strip.clientWidth); if (k !== i && clips[k]) pick(k); }, 140);
+    }, { passive: true });
+    const nav = (d, txt, name) => { const b = el('button', 'nav', txt); b.type = 'button'; b.setAttribute('aria-label', name); b.onclick = () => pick((i + d + clips.length) % clips.length); return b; };
+    const m = el('button', 'snd'); m.type = 'button'; m.onclick = toggle;
+    row.append(nav(-1, '‹', 'Morceau précédent'), strip, nav(1, '›', 'Morceau suivant'), m);
+  }
+  function pick(k) { failed = 0; start(k); }
+
   function draw() {
-    row.replaceChildren();
     box.className = !clips.length ? 'none' : isSC() ? (blocked ? 'scm blk' : 'scm') : '';
     box.hidden = !party;
-    if (!clips.length) { row.textContent = 'Pas d’extrait officiel trouvé pour les DJ de cette soirée'; return; }
-    const c = clips[i];
-    const img = c.art ? new Image() : ''; if (img) { img.src = c.art; img.alt = ''; }
-    const t = document.createElement('div'); t.className = 't';
-    const b = document.createElement('b'); b.textContent = c.title;
-    const s = document.createElement('span'); s.textContent = c.artist + (party === 'Viens La Fête' ? ' · cité par l’organisateur' : '');
-    const l = document.createElement('a'); l.href = c.link; l.target = '_blank'; l.rel = 'noreferrer'; l.textContent = c.sc ? 'Écouter sur SoundCloud' : 'Écouter sur Apple Music';
-    if (c.sc && blocked) { l.removeAttribute('href'); l.style.textDecoration = 'none'; l.textContent = 'Touche ▶ ci-dessous'; }
-    const g = document.createElement('div'); g.className = 'seg';
-    clips.forEach((_, k) => { const x = document.createElement('i'); x.style.setProperty('--p', k < i ? '100%' : '0%'); g.append(x); });
-    t.append(b, s, l, g);
-    const m = document.createElement('button'); m.type = 'button'; m.innerHTML = icon();
-    m.setAttribute('aria-label', on && unlocked ? 'Couper le son' : 'Activer le son');
-    m.onclick = toggle;
-    row.append(...(img ? [img] : []), t, m);
+    const id = party + clips.length;
+    if (id !== shown) { shown = id; build(); }
+    if (!strip) return;
+    const live = on && unlocked, m = row.querySelector('.snd');
+    m.innerHTML = icon(); m.setAttribute('aria-label', live ? 'Couper le son' : 'Activer le son');
+    strip.querySelectorAll('a').forEach(l => { l.textContent = isSC() ? (blocked ? 'Touche ▶ ci-dessous' : 'SoundCloud ↗') : 'Apple Music ↗'; });
+    seg.querySelectorAll('i').forEach((x, k) => x.style.setProperty('--p', k < i ? '100%' : '0%'));
+    const left = i * strip.clientWidth;
+    if (Math.abs(strip.scrollLeft - left) > 2) strip.scrollTo({ left, behavior: i && !matchMedia('(prefers-reduced-motion:reduce)').matches ? 'smooth' : 'instant' });
   }
 
   // --- SoundCloud : un seul lecteur, visible, qui saute d'un passage à l'autre ---
@@ -1044,7 +1075,7 @@
     seek = false;
     if (!playing) { playing = true; clearTimeout(watch); if (blocked || !unlocked) { blocked = false; unlocked = true; draw(); } }
     const s = Math.max(0, (p - pos) / 1000);
-    row.querySelectorAll('.seg i')[i]?.style.setProperty('--p', Math.min(100, s / SCLIP * 100) + '%');
+    seg.querySelectorAll('i')[i]?.style.setProperty('--p', Math.min(100, s / SCLIP * 100) + '%');
     W.setVolume(Math.round(100 * Math.max(.05, Math.min(1, s / FADE, (SCLIP - s) / FADE))));
     if (s >= SCLIP) scStart((i + 1) % clips.length);
   }
@@ -1095,7 +1126,7 @@
     const a = A[cur], b = A[1 - cur];
     if (!clips.length || isSC() || a.paused) return;
     const t = a.currentTime, end = Math.min(ends, (a.duration || 30) - .2);
-    box.querySelectorAll('.seg i')[i]?.style.setProperty('--p', Math.min(100, t / end * 100) + '%');
+    seg.querySelectorAll('i')[i]?.style.setProperty('--p', Math.min(100, t / end * 100) + '%');
     if (fade) {
       a.volume = Math.min(1, Math.max(.05, t / fade));
       if (!b.paused && !b.muted) { const v = b.volume - .1 / fade; if (v <= 0) { b.pause(); load(b, (i + 1) % clips.length); } else b.volume = v; }
