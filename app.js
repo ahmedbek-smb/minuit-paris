@@ -14,7 +14,10 @@
   const eur = p => p.toLocaleString('fr-FR', { minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }) + ' €';
   const main = $('main'), dlg = $('dialog'), art = $('article');
   const styles = ['Tous', 'Techno', 'Acid', 'Drum & bass', 'Trance', 'Hardcore', 'Bass', 'Électro', 'EDM', 'House', 'Disco'];
-  const F = { style: 'Tous', max: 100, order: 'heavy' };
+  const F = { style: 'Tous', max: 100, size: '', order: 'heavy' };
+  // Tailles : XS moins de 200 personnes, S 200 à 399, M 400 à 799, L 800 à 1 999, XL 2 000 et plus.
+  const sizes = { XS: 'moins de 200', S: '200 à 399', M: '400 à 799', L: '800 à 1 999', XL: '2 000 et plus' };
+  const size = p => p.size ? `<b class="size" title="Taille de la salle"><i>${p.size[0]}</i>~${p.size[1]} pers.</b>` : '<b class="size"><i>?</i>Taille inconnue</b>';
   let id = PARTIES[0].id, paused = false, busy = false, msg = '', S = {}, wheelAt = 0, y0 = 0;
 
   const where = p => p.town || `Paris ${p.arr}${p.arr === 1 ? 'ᵉʳ' : 'ᵉ'}`;
@@ -23,14 +26,14 @@
   const byVote = (a, b) => (known(b)?.avg ?? -1) - (known(a)?.avg ?? -1) || (known(b)?.n || 0) - (known(a)?.n || 0);
   const votes = n => n ? n + ' vote' + (n > 1 ? 's' : '') : 'Aucun vote';
   const list = () => {
-    const l = PARTIES.filter(p => p.price <= F.max && (F.style === 'Tous' || p.genre.toLowerCase().includes(F.style.toLowerCase())));
+    const l = PARTIES.filter(p => p.price <= F.max && (!F.size || p.size?.[0] === F.size) && (F.style === 'Tous' || p.genre.toLowerCase().includes(F.style.toLowerCase())));
     return F.order === 'prix' ? l.sort((a, b) => a.price - b.price) : F.order === 'votes' ? l.sort(byVote) : l;
   };
   const cur = () => PARTIES.find(p => p.id === id);
   const tag = p => p.id === 144 ? 'Sur place' : [33, 59].includes(p.id) ? 'Attente' : 'Billets';
 
   function draw() {
-    let l = list(); if (!l.length) { F.style = 'Tous'; F.max = 100; l = list(); }
+    let l = list(); if (!l.length) { F.style = 'Tous'; F.max = 100; F.size = ''; l = list(); }
     let i = l.findIndex(p => p.id === id); if (i < 0) { i = 0; id = l[0].id; }
     const p = l[i];
     main.innerHTML = `
@@ -43,7 +46,7 @@
       <div class="count">${String(i + 1).padStart(2, '0')} <small>/ ${l.length}</small></div>
       <aside><button class="circle" data-a="prev" aria-label="Soirée précédente">${ic('up')}</button><button class="circle" data-a="next" aria-label="Soirée suivante">${ic('down')}</button></aside>
       <div class="foot"><section aria-live="polite">
-        <div class="tag"><span>Dès ${eur(p.price)}</span>${esc(p.theme)}</div>
+        <div class="tag"><span>Dès ${eur(p.price)}</span>${size(p)}${esc(p.theme)}</div>
         <h1 class="${p.name.length > 23 ? 'long' : ''}">${esc(p.name)}</h1>
         <div class="line">${ic('pin')}${esc(p.club)} · ${where(p)} ${ic('clock')}${esc(p.time)}</div>
         <div class="line">${ic('note')}${esc(p.genre)}</div>
@@ -95,12 +98,14 @@
     pause: () => { paused = !paused; play(); },
     filtres: () => open('Filtres', `<label>Musique<select data-f="style">${styles.map(s => opt(s, s, F.style)).join('')}</select></label>
       <label>Budget<select data-f="max">${[100, 20, 30, 40].map(n => opt(n, n === 100 ? 'Tous les prix' : n + ' € max', F.max)).join('')}</select></label>
+      <label>Taille de la salle<select data-f="size">${opt('', 'Toutes', F.size) + Object.entries(sizes).map(([k, t]) => opt(k, `${k} · ${t} personnes`, F.size)).join('')}</select></label>
       <label>Ordre<select data-f="order">${opt('heavy', 'De la plus heavy à la plus house', F.order) + opt('prix', 'Prix croissant', F.order) + opt('votes', 'Mieux notées (parmi tes votes)', F.order)}</select></label>
       <button class="lime" data-a="apply"></button>`) || seen(),
-    apply: () => { if (!list().length) { F.style = 'Tous'; F.max = 100; } dlg.close(); go(list()[0].id); },
+    apply: () => { if (!list().length) { F.style = 'Tous'; F.max = 100; F.size = ''; } dlg.close(); go(list()[0].id); },
     sets: () => { const p = cur(), N = { youtube: 'YouTube', shotgun: 'Shotgun', mixcloud: 'Mixcloud', tsugi: 'Tsugi', soundcloud: 'SoundCloud' };
       open('À écouter', `<h3>${esc(p.name)} · ${esc(p.club)}</h3><p>${esc(p.listen)}</p><p class="notice">Sets et titres déjà publiés. La musique du 31 reste au choix des DJ.</p>` + p.mix.map(([t, u, k]) => `<a class="row sound" target="_blank" rel="noreferrer" href="${esc(u)}">${ic('play')}<div>${esc(t)}<small>${N[k]} · Nouvel onglet</small></div></a>`).join('')); },
     infos: () => { const p = cur(); open('Infos', `${p.webp ? `<img src="${p.id}.webp" alt="Affiche ${esc(p.name)}">` : ''}<h3>${esc(p.name)} · ${esc(p.club)}</h3><p>${esc(p.desc)}</p><p>${esc(p.address)} · ${where(p)}<br>${esc(p.time)} · Dès ${eur(p.price)}</p>
+      <p>${p.size ? `Salle ${p.size[0]} : environ ${p.size[1]} personnes. ${esc(p.size[2] || '')} Ordre de grandeur, la jauge du soir peut changer.` : 'Taille de la salle inconnue.'}</p>
       <p>Tarif indicatif relevé en décembre 2026. Vérifie les frais, les conditions et les places restantes sur la billetterie.</p><a class="lime" href="${esc(p.url)}" target="_blank" rel="noreferrer">Voir les billets</a>`); }
   };
   const seen = () => { const n = list().length, b = $('[data-a=apply]', art); if (b) b.textContent = n ? `Voir ${n} soirée${n > 1 ? 's' : ''}` : 'Aucun résultat · Tout afficher'; };
@@ -108,7 +113,7 @@
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-a],[data-go],[data-v]');
     if (!b) { if (e.target === dlg) dlg.close(); else if (e.target.closest('.film')) act.pause(); return; }
-    if (b.dataset.a) act[b.dataset.a](); else if (b.dataset.go) { if (dlg.open) { dlg.close(); F.style = 'Tous'; F.max = 100; } go(+b.dataset.go); } else vote(b.dataset.v === '' ? null : +b.dataset.v);
+    if (b.dataset.a) act[b.dataset.a](); else if (b.dataset.go) { if (dlg.open) { dlg.close(); F.style = 'Tous'; F.max = 100; F.size = ''; } go(+b.dataset.go); } else vote(b.dataset.v === '' ? null : +b.dataset.v);
   });
   art.addEventListener('change', e => { const k = e.target.dataset.f; if (k) { F[k] = k === 'max' ? +e.target.value : e.target.value; seen(); } });
   dlg.addEventListener('close', play);

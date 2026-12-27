@@ -38,7 +38,11 @@ const PARTIES = [
   "town": "Villebon-sur-Yvette (91)",
   "listen": "Creeds, Vieze Asbak et Anxhela au Grand Dôme. Rooler est cité dans le titre et la liste des artistes, mais absent du descriptif. Vérifie sa présence avant de réserver.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "XL",
+   "6 400"
+  ]
  },
  {
   "id": 7,
@@ -73,7 +77,11 @@ const PARTIES = [
   "town": "",
   "listen": "Trois noms de la scène hard au Phantom. Vortek’s en live, Caravel au Gotec et Anderex chez Gearbox.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "XL",
+   "3 400"
+  ]
  },
  {
   "id": 150,
@@ -128,7 +136,11 @@ const PARTIES = [
   "town": "",
   "listen": "Killoverjoy, ThunderSamurai et DJ Épicurien, à écouter dans leurs sets et morceaux publiés.",
   "poster": false,
-  "webp": false
+  "webp": false,
+  "size": [
+   "XS",
+   "150"
+  ]
  },
  {
   "id": 8,
@@ -168,7 +180,11 @@ const PARTIES = [
   "town": "",
   "listen": "De RUIZ OSC1 à Kaltblume, quatre artistes du Dojo. Elli Acula est ici en duo avec ANNĒ.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "XL",
+   "2 400"
+  ]
  },
  {
   "id": 6,
@@ -203,7 +219,11 @@ const PARTIES = [
   "town": "",
   "listen": "Deux passages de Majes chez Impact Rave et un set d’Andata pour explorer la partie bounce de la nuit.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "XL",
+   "3 000"
+  ]
  },
  {
   "id": 14,
@@ -243,7 +263,11 @@ const PARTIES = [
   "town": "",
   "listen": "Écoute Samantha Togni dans deux studios différents, David Asko chez KSET et Hugo Prime au Mia Mao.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "M",
+   "700"
+  ]
  },
  {
   "id": 65,
@@ -273,7 +297,8 @@ const PARTIES = [
   "town": "Montereau-Fault-Yonne (77)",
   "listen": "Deux lives de Polar Inertia, à Tbilissi puis au festival Neopop, pour découvrir le duo avant sa performance prolongée.",
   "poster": true,
-  "webp": true
+  "webp": true,
+  "size": null
  },
  {
   "id": 59,
@@ -323,7 +348,11 @@ const PARTIES = [
   "town": "",
   "listen": "CH4i et Aesthetic Bitch sont à l’affiche. Voici leurs sets.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "S",
+   "300"
+  ]
  },
  {
   "id": 108,
@@ -358,7 +387,11 @@ const PARTIES = [
   "town": "",
   "listen": "Dinosaurus Garden est au programme avec MALEA, elerua et Req1. Voici ses morceaux publiés sur SoundCloud.",
   "poster": false,
-  "webp": false
+  "webp": false,
+  "size": [
+   "S",
+   "200"
+  ]
  },
  {
   "id": 152,
@@ -388,7 +421,11 @@ const PARTIES = [
   "town": "",
   "listen": "Spectrum Waves garde les noms secrets jusqu’au jour J. Ces sets ont été enregistrés à ses soirées précédentes : ce ne sont pas les DJ annoncés.",
   "poster": false,
-  "webp": false
+  "webp": false,
+  "size": [
+   "L",
+   "1 100"
+  ]
  },
  {
   "id": 144,
@@ -413,7 +450,11 @@ const PARTIES = [
   "town": "Malakoff (92)",
   "listen": "La Maison Sonore propose une scène ouverte pendant 34 heures, sans liste fixe de DJ. Ce live y a été enregistré en octobre 2026.",
   "poster": true,
-  "webp": true
+  "webp": true,
+  "size": [
+   "XS",
+   "50"
+  ]
  },
  {
   "id": 151,
@@ -443,7 +484,11 @@ const PARTIES = [
   "town": "",
   "listen": "Byron Yeates chez SECTION. et Julie Desire chez Rinse France. Lüma-G complète l’affiche.",
   "poster": false,
-  "webp": false
+  "webp": false,
+  "size": [
+   "M",
+   "400"
+  ]
  },
  {
   "id": 154,
@@ -478,7 +523,8 @@ const PARTIES = [
   "town": "",
   "listen": "Le 31, u.r.trax et Ouri joueront ensemble. Ici, tu peux les découvrir séparément, après Bamao Yendé.",
   "poster": true,
-  "webp": true
+  "webp": true,
+  "size": null
  },
  {
   "id": 40,
@@ -508,7 +554,11 @@ const PARTIES = [
   "town": "",
   "listen": "Clara Kimera partage la session ARTE avec Chloé et Tatie Dee. Leoewski est aussi au programme du Petit Bain.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "M",
+   "450"
+  ]
  },
  {
   "id": 153,
@@ -543,7 +593,11 @@ const PARTIES = [
   "town": "",
   "listen": "Trois sessions Rinse France pour comparer les univers de Lisa More, Rebequita et De Grandi.",
   "poster": false,
-  "webp": false
+  "webp": false,
+  "size": [
+   "S",
+   "300"
+  ]
  },
  {
   "id": 26,
@@ -578,7 +632,11 @@ const PARTIES = [
   "town": "",
   "listen": "Trois facettes de la nuit avec Guedra Guedra en live, Pekodjinn à Londres et K de Kabylie Minogue avec Kasbah.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "M",
+   "600"
+  ]
  },
  {
   "id": 16,
@@ -613,7 +671,11 @@ const PARTIES = [
   "town": "",
   "listen": "MORTEN à Tomorrowland pour la future rave, Gregor Salto chez SLAM! pour le côté house. Compare les deux têtes d’affiche.",
   "poster": false,
-  "webp": false
+  "webp": false,
+  "size": [
+   "M",
+   "600"
+  ]
  },
  {
   "id": 33,
@@ -648,7 +710,12 @@ const PARTIES = [
   "town": "",
   "listen": "Modgeist est annoncé au Babour. Hilit Kolet joue à l’after du Cabaret Sauvage, avec un billet distinct.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "S",
+   "200",
+   "Babour Sauvage. L’after au Cabaret Sauvage est bien plus grand : environ 1 200 personnes."
+  ]
  },
  {
   "id": 58,
@@ -678,7 +745,11 @@ const PARTIES = [
   "town": "",
   "listen": "Ten Fingerz aux platines puis Crâne de Poule en live. Deux formats à retrouver aux 42 Marches.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "S",
+   "300"
+  ]
  },
  {
   "id": 42,
@@ -713,7 +784,11 @@ const PARTIES = [
   "town": "",
   "listen": "Deux sets de Baccus pour explorer la French touch, puis une production de Milton Shadow.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "S",
+   "300"
+  ]
  },
  {
   "id": 24,
@@ -743,7 +818,11 @@ const PARTIES = [
   "town": "",
   "listen": "Paul Cut jouera en solo toute la nuit. Ces deux sessions le montrent en duo, au Djoon puis chez Rinse France.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "M",
+   "700"
+  ]
  },
  {
   "id": 95,
@@ -783,6 +862,10 @@ const PARTIES = [
   "town": "",
   "listen": "Quatre membres de la Djoon Family dans leur club. Commence par Young Pulse, puis compare Kapela et Greg Gauthier avant le duo avec Afshin.",
   "poster": false,
-  "webp": true
+  "webp": true,
+  "size": [
+   "S",
+   "300"
+  ]
  }
 ];
