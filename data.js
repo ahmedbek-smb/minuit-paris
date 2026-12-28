@@ -6,10 +6,10 @@ const PARTIES = [
   "club": "Le Grand Dôme",
   "arr": 0,
   "time": "20h – 7h",
-  "price": 26,
+  "price": 38.99,
   "genre": "Hard techno · Hardcore · Rave",
   "theme": "Rave XXL · Essonne",
-  "desc": "Creeds, Anxhela, Vieze Asbak, Schlasherz, Dikke Baap et d’autres invités. Prix indicatif. Attention, les billets à 3,50 € sont des trajets en navette. Vérifie l’accès et le retour.",
+  "desc": "Creeds, Anxhela, Vieze Asbak, Schlasherz, Dikke Baap et d’autres invités. Billets « avant 22h » épuisés, tarif normal dès 38,99 € (relevé le 28 décembre). Attention, les billets à 3,50 € sont des trajets en navette. Vérifie l’accès et le retour.",
   "address": "3 rue du Grand Dôme",
   "vid": "",
   "url": "https://shotgun.live/fr/events/illusion-nye-xxl-rave-rooler-santos-dikke-baap",
@@ -89,7 +89,7 @@ const PARTIES = [
   "club": "Studio 56 Paris",
   "arr": 11,
   "time": "23h – 10h",
-  "price": 10.99,
+  "price": 12.99,
   "genre": "Acid techno · Hard techno",
   "theme": "Onze heures de club",
   "desc": "FAN’F ouvre à 23h, suivi de Mikey, Killoverjoy, ThunderSamurai, DJ Épicurien et Stax. Le billet after donne seulement accès à partir de 6h.",
@@ -143,133 +143,6 @@ const PARTIES = [
   ]
  },
  {
-  "id": 8,
-  "name": "GRÜV NYE",
-  "club": "Dojo de Paris",
-  "arr": 14,
-  "time": "23h – 9h",
-  "price": 17.99,
-  "genre": "Techno · Hardgroove",
-  "theme": "After 4h–9h · nuit épuisée",
-  "desc": "RUIZ OSC1 signe la programmation, avec Elli Acula, Antigone, Kaltblume et Alex Nantaya. La nuit complète est épuisée : il reste la liste d’attente dans l’appli Shotgun, ou les billets after de 4h à 9h, dès 17,99 € (relevé le 27 décembre).",
-  "address": "21 avenue de la Porte de Châtillon",
-  "vid": "bM9a-_LjQCo",
-  "url": "https://shotgun.live/fr/events/gruv-nye-2026",
-  "mix": [
-   [
-    "Elli Acula b2b ANNĒ | Techno DJ Set | SECTION. x Glitch Festival | 2026",
-    "https://www.youtube.com/watch?v=5JQVo7SeNa4",
-    "youtube"
-   ],
-   [
-    "RUIZ OSC1 | Techno DJ Set | SECTION. | August 2025",
-    "https://www.youtube.com/watch?v=hgjwSwmLF44",
-    "youtube"
-   ],
-   [
-    "Antigone (DJ set) | Rinse France",
-    "https://www.youtube.com/watch?v=EUzKuIVmACg",
-    "youtube"
-   ],
-   [
-    "Kaltblume — Live From Paris — 60 Min DJ Set",
-    "https://www.youtube.com/watch?v=Kzx-n9ssvgA",
-    "youtube"
-   ]
-  ],
-  "town": "",
-  "listen": "De RUIZ OSC1 à Kaltblume, quatre artistes du Dojo. Elli Acula est ici en duo avec ANNĒ.",
-  "poster": false,
-  "webp": true,
-  "size": [
-   "XL",
-   "2 400"
-  ]
- },
- {
-  "id": 6,
-  "name": "Fluid NYE",
-  "club": "Mia Mao",
-  "arr": 19,
-  "time": "23h – 7h",
-  "price": 30,
-  "genre": "Trance · Hardbounce · Hardcore",
-  "theme": "Sans photos ni vidéos",
-  "desc": "Majes, Andata, ADB, Betïses et Kuki en duo avec AMRK. 3 000 m² de club, appareils photo et vidéos interdits pendant la soirée.",
-  "address": "2 rue de la Clôture",
-  "vid": "KalBxgEaN0U",
-  "url": "https://shotgun.live/fr/events/fluid-nye-majes-adb-andata-betises-mia-mao",
-  "mix": [
-   [
-    "Majes live at Impact Rave | Under The Dome",
-    "https://www.youtube.com/watch?v=wdJsQczcn5w",
-    "youtube"
-   ],
-   [
-    "ANDATA Live @ Graf Karl – 2 Hour Groovy & Bouncy Techno DJ Set | Kassel, 2025",
-    "https://www.youtube.com/watch?v=zQDOzo6gN74",
-    "youtube"
-   ],
-   [
-    "MAJES Live @ IMPACT WINTER RAVE 2023 | Techno Trance - Rave DJ SET",
-    "https://www.youtube.com/watch?v=CMDNWwrvJvc",
-    "youtube"
-   ]
-  ],
-  "town": "",
-  "listen": "Deux passages de Majes chez Impact Rave et un set d’Andata pour explorer la partie bounce de la nuit.",
-  "poster": false,
-  "webp": true,
-  "size": [
-   "XL",
-   "3 000"
-  ]
- },
- {
-  "id": 14,
-  "name": "DI.X.31 Minuit.Midi",
-  "club": "FVTVR",
-  "arr": 13,
-  "time": "Minuit – midi",
-  "price": 31,
-  "genre": "Techno · Acid · Hard techno",
-  "theme": "Performances queer · 18+",
-  "desc": "David Asko, Samantha Togni, Hugo Prime, Ombrar et Anasti. La fiche mentionne 23h, le descriptif minuit. Billet à 31 € avec heure limite, after seul dès 6h à 21 € selon le guide.",
-  "address": "32 quai d’Austerlitz",
-  "vid": "LyPanSF3BEI",
-  "url": "https://shotgun.live/fr/events/di-x-techno-underground-7",
-  "mix": [
-   [
-    "Samantha Togni | Techno DJ Set | SECTION. | July 2026",
-    "https://www.youtube.com/watch?v=v9ECUK7JMEE",
-    "youtube"
-   ],
-   [
-    "DAVID ASKO x KSET / 2026.01.05 | Techno, Electro, Electronic DJ Set",
-    "https://www.youtube.com/watch?v=L7CEFLvhaiE",
-    "youtube"
-   ],
-   [
-    "Samantha Togni (Techno DJ Set) | Rinse France",
-    "https://www.youtube.com/watch?v=EoVWG6TCbRY",
-    "youtube"
-   ],
-   [
-    "HUGO PRIME [MIA MAO live] DJ set | Techno",
-    "https://www.youtube.com/watch?v=Be2EdA1jlNE",
-    "youtube"
-   ]
-  ],
-  "town": "",
-  "listen": "Écoute Samantha Togni dans deux studios différents, David Asko chez KSET et Hugo Prime au Mia Mao.",
-  "poster": false,
-  "webp": true,
-  "size": [
-   "M",
-   "700"
-  ]
- },
- {
   "id": 65,
   "name": "Khaos NYE II",
   "club": "Entrepôt secret",
@@ -299,60 +172,6 @@ const PARTIES = [
   "poster": true,
   "webp": true,
   "size": null
- },
- {
-  "id": 59,
-  "name": "La Scarlette",
-  "club": "Le Hasard Ludique",
-  "arr": 18,
-  "time": "22h – 5h",
-  "price": 18,
-  "genre": "Trance · Bounce · Techno",
-  "theme": "Liste d’attente",
-  "desc": "Aesthetic Bitch, CH4i, Deleter et performances drag par Noir. Le tarif indiqué dans le guide s’applique avant 23h. Vérifie la revente officielle.",
-  "address": "128 avenue de Saint-Ouen",
-  "vid": "Y1Ca3ToQIE8",
-  "url": "https://shotgun.live/fr/events/la-scarlette-new-year-eve",
-  "mix": [
-   [
-    "CH4I I TRANCE, HARD TRANCE DJ SET I UNUSED RECORDS",
-    "https://www.youtube.com/watch?v=C1tBAeIWi4Q",
-    "youtube"
-   ],
-   [
-    "Canelle Doublekick × Aesthetic Bitch — Ibiza Trance",
-    "https://www.tsugi.fr/canelle-doublekick-b2b-aesthetic-bitch-ibiza-trance-dj-set/",
-    "tsugi"
-   ],
-   [
-    "CH4i — DJ set à La Clairière",
-    "https://soundcloud.com/user-996341349-810357234/la-clairiere-final-set",
-    "soundcloud"
-   ],
-   [
-    "Aesthetic Bitch — Into You 1998 (mashup)",
-    "https://soundcloud.com/aesthetic_bitch/binary-finary-x-ariana-1",
-    "soundcloud"
-   ],
-   [
-    "CH4i — DJ set à La Machine du Moulin Rouge",
-    "https://soundcloud.com/user-996341349-810357234/after-show-miss-bashful",
-    "soundcloud"
-   ],
-   [
-    "Aesthetic Bitch — Live à Madame Loyal, Paris",
-    "https://soundcloud.com/aesthetic_bitch/live-madame-loyal-paris-07-04",
-    "soundcloud"
-   ]
-  ],
-  "town": "",
-  "listen": "CH4i et Aesthetic Bitch sont à l’affiche. Voici leurs sets.",
-  "poster": false,
-  "webp": true,
-  "size": [
-   "S",
-   "300"
-  ]
  },
  {
   "id": 108,
@@ -532,7 +351,7 @@ const PARTIES = [
   "club": "Petit Bain",
   "arr": 13,
   "time": "22h – 5h30",
-  "price": 28,
+  "price": 30,
   "genre": "Électro · Trance · Breakbeat",
   "theme": "Duos sur la Seine",
   "desc": "Une nuit de sets en duo avec notamment rosaliedu28 et esone, Majeur Mineur et limak, Surya et bahamas. Clara Kimera est aussi à l’affiche.",
@@ -566,7 +385,7 @@ const PARTIES = [
   "club": "Point Éphémère",
   "arr": 10,
   "time": "23h – 5h",
-  "price": 21.63,
+  "price": 23.69,
   "genre": "Électro · Bass · Baile funk",
   "theme": "New Year’s Party",
   "desc": "Le guide annonce notamment Lisa More, Rebequita, Glitter55, De Grandi et Louise Petrouchka. Consulte le programme final avant de réserver.",
@@ -678,55 +497,15 @@ const PARTIES = [
   ]
  },
  {
-  "id": 33,
-  "name": "¡10 Years of Sauvage!",
-  "club": "Babour & Cabaret Sauvage",
-  "arr": 19,
-  "time": "23h – 15h",
-  "price": 9,
-  "genre": "House · Électro · Techno",
-  "theme": "Liste d’attente · Nuit",
-  "desc": "Deux billets distincts. La nuit au Babour Sauvage avec Microclimat se prolonge jusqu’à 15h. L’after au Cabaret Sauvage se tient de 6h à midi avec Hilit Kolet, Nicol et Pepiita. Le premier tarif du guide reste à confirmer.",
-  "address": "59 boulevard Macdonald",
-  "vid": "UI2JRWCFUxg",
-  "url": "https://shotgun.live/fr/events/10-years-of-sauvage",
-  "mix": [
-   [
-    "Modgeist live at SUPERBOOTH24",
-    "https://www.youtube.com/watch?v=lsqG7IaLu_Q",
-    "youtube"
-   ],
-   [
-    "Hilit Kolet live from Defected HQ ('Techno Disco' DJ set)",
-    "https://www.youtube.com/watch?v=2b5qG_QVehc",
-    "youtube"
-   ],
-   [
-    "Hilit Kolet | Mixmag Lab IMS | AlphaTheta Takeover",
-    "https://www.youtube.com/watch?v=WQ5f01BQ8Ds",
-    "youtube"
-   ]
-  ],
-  "town": "",
-  "listen": "Modgeist est annoncé au Babour. Hilit Kolet joue à l’after du Cabaret Sauvage, avec un billet distinct.",
-  "poster": false,
-  "webp": true,
-  "size": [
-   "S",
-   "200",
-   "Babour Sauvage. L’after au Cabaret Sauvage est bien plus grand : environ 1 200 personnes."
-  ]
- },
- {
   "id": 58,
   "name": "House O’Drome × Soleil Plein × Tilt",
   "club": "42 Marches",
   "arr": 12,
   "time": "20h – midi",
-  "price": 10,
+  "price": 35,
   "genre": "House · Disco · Électro",
   "theme": "Deux scènes, seize heures",
-  "desc": "Dîner cocktail, club puis after. Jimmy Disco et Ten Fingerz jouent sur vinyle, Crâne de Poule en live. Vérifie la formule et le créneau du billet.",
+  "desc": "Dîner cocktail, club puis after. Jimmy Disco et Ten Fingerz jouent sur vinyle, Crâne de Poule en live. Club et after à 35 €, dernière vague. After seul à 10 €.",
   "address": "Esplanade Johnny-Hallyday",
   "vid": "",
   "url": "https://shotgun.live/fr/events/soleil-plein-nye-x-42m",
@@ -760,7 +539,7 @@ const PARTIES = [
   "price": 30,
   "genre": "House · Disco · French touch",
   "theme": "Spécial French touch",
-  "desc": "Baccus invite ELTE et Milton Shadow pour une nuit de disco et de house française. Tarif à 30 € avant 23h, 40 € sans contrainte horaire.",
+  "desc": "Baccus invite ELTE et Milton Shadow pour une nuit de disco et de house française. Il reste le billet à 30 € avec entrée avant 23h ; celui sans contrainte horaire est épuisé.",
   "mix": [
    [
     "Baccus — Lawless Records",
