@@ -143,6 +143,37 @@ const PARTIES = [
   ]
  },
  {
+  "vid": "",
+  "town": "",
+  "id": 171,
+  "name": "Monarch NYE",
+  "club": "Le Saint-Merri",
+  "arr": 4,
+  "time": "23h – 9h",
+  "price": 41,
+  "genre": "Techno · Hardgroove",
+  "theme": "21+ · Tenue sexy obligatoire",
+  "desc": "DMN DJ, Acid Oslo, Cool Tiger et SOBO.0 pour dix heures de techno. Soirée queer et kinky : cuir, latex, lingerie ou transparence exigés, sans quoi l’entrée est refusée et non remboursée. Interdit aux moins de 21 ans, photos interdites. Il reste le dernier tarif à 41 € ; le billet à 19 € ne vaut qu’à partir de 5h (relevé le 28 décembre).",
+  "address": "14 rue Saint-Merri",
+  "url": "https://shotgun.live/fr/events/monarch-nye-2027",
+  "listen": "DMN DJ et Cool Tiger dans leurs morceaux publiés. Aucun morceau retenu pour Acid Oslo et SOBO.0.",
+  "mix": [
+   [
+    "DMN — Live au KitKat Club, Gegen (novembre 2024)",
+    "https://soundcloud.com/dmndj/gegen1stnov24",
+    "soundcloud"
+   ],
+   [
+    "DMN — Mix pour À la Folie",
+    "https://soundcloud.com/dmndj/alafolie",
+    "soundcloud"
+   ]
+  ],
+  "poster": true,
+  "webp": true,
+  "size": null
+ },
+ {
   "id": 65,
   "name": "Khaos NYE II",
   "club": "Entrepôt secret",
@@ -169,6 +200,37 @@ const PARTIES = [
   ],
   "town": "Montereau-Fault-Yonne (77)",
   "listen": "Deux lives de Polar Inertia, à Tbilissi puis au festival Neopop, pour découvrir le duo avant sa performance prolongée.",
+  "poster": true,
+  "webp": true,
+  "size": null
+ },
+ {
+  "vid": "",
+  "town": "Montreuil (93)",
+  "id": 172,
+  "name": "Minuit Pile",
+  "club": "Lieu secret",
+  "arr": 0,
+  "time": "22h – 6h",
+  "price": 23.1,
+  "genre": "Techno · Trance · Acid · Breakbeat",
+  "theme": "Disorder × L’Esprit Léger",
+  "desc": "Etienne Nogues, 2VINE, Dee Lali, Himeji, Apéro Notturno, La Houle et d’autres sur deux scènes, avec un espace chill et un jardin. Billet toute la nuit à 23,10 € ; 17,99 € si tu arrives avant 22h30, 20 € avant 23h30. Aucune vente sur place (relevé le 28 décembre).",
+  "address": "Adresse secrète, près du métro Robespierre",
+  "url": "https://shotgun.live/fr/events/disorder-x-l-esprit-leger-minuit-pile",
+  "listen": "Etienne Nogues, 2VINE, Dee Lali et Himeji dans leurs morceaux publiés.",
+  "mix": [
+   [
+    "Himeji — Endless Trancy Summer Mix",
+    "https://soundcloud.com/himeji_sm/endless-trancy-summer-mix",
+    "soundcloud"
+   ],
+   [
+    "Himeji — Get Higher mix",
+    "https://soundcloud.com/himeji_sm/get-higher-mix",
+    "soundcloud"
+   ]
+  ],
   "poster": true,
   "webp": true,
   "size": null
@@ -344,6 +406,61 @@ const PARTIES = [
   "poster": true,
   "webp": true,
   "size": null
+ },
+ {
+  "vid": "",
+  "town": "",
+  "id": 170,
+  "name": "Ma Sœur",
+  "club": "À la Folie",
+  "arr": 19,
+  "time": "22h – midi",
+  "price": 26.65,
+  "genre": "House · Techno",
+  "theme": "Queer · Quatorze heures",
+  "desc": "Plus de quinze DJ et plusieurs collectifs queer, dont Discoquette, Griffes d’Anges et With Us, avec performances drag et after jusqu’à midi. Il reste le dernier tarif toute la nuit à 26,65 € ; le billet à 15,50 € ne vaut qu’après 5h (relevé le 28 décembre).",
+  "address": "26 avenue Corentin-Cariou, parc de la Villette",
+  "url": "https://shotgun.live/fr/events/ma-soeur-reveillon",
+  "listen": "Ok Pal!, Ixpé, A-440, Want One ? et PAULINA dans des sets et mix déjà publiés.",
+  "mix": [
+   [
+    "Ok Pal! — Discoquette Family Mix #2",
+    "https://soundcloud.com/discoquette/discoquette-family-mix-ok-pal",
+    "soundcloud"
+   ],
+   [
+    "Want One ? b2b Passif — Closing au Virage",
+    "https://soundcloud.com/griffes-danges/closing-virage-want-one-b2b-passif",
+    "soundcloud"
+   ],
+   [
+    "Ixpé — Discoquette Family Mix #1",
+    "https://soundcloud.com/discoquette/discoquette-family-mix-1-ixpe",
+    "soundcloud"
+   ],
+   [
+    "A-440 b2b Ixpé — Golosa × Discoquette, juillet 2024",
+    "https://soundcloud.com/golosaberlin/a440-b2b-ixpe",
+    "soundcloud"
+   ],
+   [
+    "PAULINA — Cloudy Rave",
+    "https://soundcloud.com/paulinadj/cloudy-rave",
+    "soundcloud"
+   ],
+   [
+    "PAULINA — Kinky Friday Nights",
+    "https://soundcloud.com/paulinadj/kinky-friday-night",
+    "soundcloud"
+   ]
+  ],
+  "poster": true,
+  "webp": true,
+  "size": [
+   "M",
+   "700",
+   "Maximum annoncé par le lieu ; un autre site indique 400."
+  ]
  },
  {
   "id": 40,

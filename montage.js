@@ -751,6 +751,94 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1e/62/21/1e622181-b6b8-4d48-549a-20ddcc6702c2/8718723058025.jpg/100x100bb.jpg"
   }
  ],
+ "Monarch NYE": [
+  {
+   "title": "Dusk",
+   "artist": "DMN DJ",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/94/12/2d/94122dcb-f0fc-b8fb-3e62-d965364ea1ef/mzaf_17066374743886150778.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/dusk/1561192898?i=1561193230&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ad/ea/a8/adeaa84f-3471-809f-1ffe-c9a8ff16460b/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Transcend Space (Porteix Remix)",
+   "artist": "Cool Tiger",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/d8/b7/d7/d8b7d715-4b29-6814-3ce8-a01428328ff7/mzaf_15059490288512083740.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/transcend-space-porteix-remix/1567043122?i=1567043127&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/5a/8c/1b5a8ccf-4378-dcb8-99d6-04ea4a4bb177/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Tornado",
+   "artist": "DMN DJ",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/05/be/29/05be2933-2fad-4ed1-7aed-7e5e49e3a93f/mzaf_13421235023585011230.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/tornado/1561192898?i=1561192921&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ad/ea/a8/adeaa84f-3471-809f-1ffe-c9a8ff16460b/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Red Blast",
+   "artist": "Cool Tiger",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/d1/db/e8/d1dbe84f-39ab-b00b-0a24-7ed7a568f04b/mzaf_17006493161477383305.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/red-blast/1473545667?i=1473545671&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/15/5a/e2/155ae2a6-16fb-fbfe-1ff2-6c337f1c2a8d/8790001262713.png/100x100bb.jpg"
+  },
+  {
+   "title": "Dawn",
+   "artist": "DMN DJ",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/0b/88/7f/0b887f67-fe29-ec9e-6c5f-4d64e0a17247/mzaf_4684135239645809039.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/dawn/1561192898?i=1561192910&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ad/ea/a8/adeaa84f-3471-809f-1ffe-c9a8ff16460b/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Warehouse for All",
+   "artist": "Cool Tiger",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/5a/42/a55a427d-ac7e-1a30-dc2e-f96470e10ba2/mzaf_16391742744310571125.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/warehouse-for-all/1497298131?i=1497298135&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ba/e8/24/bae824f1-9819-73f1-a57d-6cd0f99e7e80/8790001278530.png/100x100bb.jpg"
+  }
+ ],
+ "Minuit Pile": [
+  {
+   "title": "I Can Feel",
+   "artist": "Etienne Nogues",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/21/d0/b8/21d0b87b-5cc0-fb7d-beca-bc07be25dd3f/mzaf_6205372199242571021.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/i-can-feel/1681049115?i=1681049375&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/ff/95/62ff95e7-4191-32d0-7e43-81c524a8fdfd/3701478194549_cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Taste Of Your Love",
+   "artist": "2VINE & NEØKHIN",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/23/af/e223afe6-f185-25a2-3a18-32b3315f0216/mzaf_12800073082352591237.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/taste-of-your-love/1895145601?i=6763064536&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5f/1f/a65f1fa4-990a-a32e-5fb0-8a44d4cd878b/3667007233892_cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Ant Head 157 BPM (Zebulon Remix)",
+   "artist": "Dee Lali",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/00/14/e7001486-0f64-9778-c4d2-4dea138d5d95/mzaf_596026531783391117.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/ant-head-157-bpm-zebulon-remix/1852766254?i=1852766267&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/87/67/47876749-35bc-2b40-ca5d-cb624ba5a58f/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Not a Doll",
+   "artist": "Himeji",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/87/48/938748d2-7506-5b34-726e-f27f3f44b843/mzaf_5811332088957532256.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/not-a-doll/1836946600?i=1836946604&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/17/1e/32171eec-a4d6-a40e-6443-8fc3982917cf/3663729382610_cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Piano In Trance",
+   "artist": "Etienne Nogues",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/46/10/35/46103568-aed0-eae6-8bff-1456b71d2a11/mzaf_14855964265859949173.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/piano-in-trance/1628917724?i=1628917726&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/21/de/f6/21def6ee-0dcf-0b30-9dfb-8a32e2be3bd6/artwork.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Avenir - Dans le club (2VINE Remix)",
+   "artist": "2VINE",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/8c/ff/dd8cff2f-4956-a050-46d7-d21b37a455f8/mzaf_5199039519568115857.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/avenir-dans-le-club-2vine-remix/1882751012?i=1882751016&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/72/f4/4972f4f0-ddf4-bdde-fec0-268f714fbb8d/3667007223619_cover.jpg/100x100bb.jpg"
+  }
+ ],
  "Club Cadillac × Particles": [
   {
    "title": "Cadillac flambant neuve",
@@ -927,6 +1015,50 @@
    "sc": "https://soundcloud.com/thundersamurai/amalte-free-dl",
    "at": 0.4,
    "link": "https://soundcloud.com/thundersamurai/amalte-free-dl"
+  }
+ ],
+ "Ma Sœur": [
+  {
+   "title": "Discoquette Family Mix #2",
+   "artist": "Ok Pal!",
+   "sc": "https://soundcloud.com/discoquette/discoquette-family-mix-ok-pal",
+   "at": 0.35,
+   "link": "https://soundcloud.com/discoquette/discoquette-family-mix-ok-pal"
+  },
+  {
+   "title": "Closing au Virage",
+   "artist": "Want One ? b2b Passif",
+   "sc": "https://soundcloud.com/griffes-danges/closing-virage-want-one-b2b-passif",
+   "at": 0.4,
+   "link": "https://soundcloud.com/griffes-danges/closing-virage-want-one-b2b-passif"
+  },
+  {
+   "title": "Discoquette Family Mix #1",
+   "artist": "Ixpé",
+   "sc": "https://soundcloud.com/discoquette/discoquette-family-mix-1-ixpe",
+   "at": 0.4,
+   "link": "https://soundcloud.com/discoquette/discoquette-family-mix-1-ixpe"
+  },
+  {
+   "title": "Golosa × Discoquette, juillet 2024",
+   "artist": "A-440 b2b Ixpé",
+   "sc": "https://soundcloud.com/golosaberlin/a440-b2b-ixpe",
+   "at": 0.5,
+   "link": "https://soundcloud.com/golosaberlin/a440-b2b-ixpe"
+  },
+  {
+   "title": "Cloudy Rave",
+   "artist": "PAULINA",
+   "sc": "https://soundcloud.com/paulinadj/cloudy-rave",
+   "at": 0.4,
+   "link": "https://soundcloud.com/paulinadj/cloudy-rave"
+  },
+  {
+   "title": "Kinky Friday Nights",
+   "artist": "PAULINA",
+   "sc": "https://soundcloud.com/paulinadj/kinky-friday-night",
+   "at": 0.5,
+   "link": "https://soundcloud.com/paulinadj/kinky-friday-night"
   }
  ]
 };
