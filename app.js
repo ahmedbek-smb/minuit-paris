@@ -13,7 +13,7 @@
   const ic = (n, w = 2) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${I[n]}</svg>`;
   const eur = p => p.toLocaleString('fr-FR', { minimumFractionDigits: Number.isInteger(p) ? 0 : 2 }) + ' €';
   const main = $('main'), dlg = $('dialog'), art = $('article');
-  const styles = ['Tous', 'Techno', 'Acid', 'Drum & bass', 'Trance', 'Hardcore', 'Bass', 'Électro', 'EDM', 'House', 'Disco'];
+  const styles = ['Tous', ...['Techno', 'Acid', 'Trance', 'Hardcore'].filter(s => PARTIES.some(p => p.genre.toLowerCase().includes(s.toLowerCase())))];
   const F = { style: 'Tous', max: 100, size: '', order: 'heavy' };
   // Tailles : XS moins de 200 personnes, S 200 à 399, M 400 à 799, L 800 à 1 999, XL 2 000 et plus.
   const sizes = { XS: 'moins de 200', S: '200 à 399', M: '400 à 799', L: '800 à 1 999', XL: '2 000 et plus' };
@@ -98,8 +98,8 @@
     pause: () => { paused = !paused; play(); },
     filtres: () => open('Filtres', `<label>Musique<select data-f="style">${styles.map(s => opt(s, s, F.style)).join('')}</select></label>
       <label>Budget<select data-f="max">${[100, 20, 30, 40].map(n => opt(n, n === 100 ? 'Tous les prix' : n + ' € max', F.max)).join('')}</select></label>
-      <label>Taille de la salle<select data-f="size">${opt('', 'Toutes', F.size) + Object.entries(sizes).map(([k, t]) => opt(k, `${k} · ${t} personnes`, F.size)).join('')}</select></label>
-      <label>Ordre<select data-f="order">${opt('heavy', 'De la plus heavy à la plus house', F.order) + opt('prix', 'Prix croissant', F.order) + opt('votes', 'Mieux notées (parmi tes votes)', F.order)}</select></label>
+      <label>Taille de la salle<select data-f="size">${opt('', 'Toutes', F.size) + Object.entries(sizes).filter(([k]) => PARTIES.some(p => p.size?.[0] === k)).map(([k, t]) => opt(k, `${k} · ${t} personnes`, F.size)).join('')}</select></label>
+      <label>Ordre<select data-f="order">${opt('heavy', 'De la plus heavy à la plus douce', F.order) + opt('prix', 'Prix croissant', F.order) + opt('votes', 'Mieux notées (parmi tes votes)', F.order)}</select></label>
       <button class="lime" data-a="apply"></button>`) || seen(),
     apply: () => { if (!list().length) { F.style = 'Tous'; F.max = 100; F.size = ''; } dlg.close(); go(list()[0].id); },
     sets: () => { const p = cur(), N = { youtube: 'YouTube', shotgun: 'Shotgun', mixcloud: 'Mixcloud', tsugi: 'Tsugi', soundcloud: 'SoundCloud' };

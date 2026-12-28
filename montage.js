@@ -445,11 +445,18 @@
  ],
  "NYE – Cocoon": [
   {
-   "title": "Dreaming Is Essential (feat. Ruin)",
-   "artist": "Byron Yeates",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/16/37/3c/16373ceb-e2b5-d4f7-2b7d-8dce1dc49bab/mzaf_18245244527760828698.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/dreaming-is-essential-feat-ruin/1684805026?i=1684805029&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/bc/ab/90/bcab900f-b504-3856-f87e-07fae0929328/0603051916469_cover.jpg/100x100bb.jpg"
+   "title": "Ritual Technician (Maara Remix)",
+   "artist": "Lawrence Lee & Byron Yeates",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/93/ad/3493ad2f-d178-0459-1d15-f84f8310e5c1/mzaf_2619194140791965768.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/ritual-technician-maara-remix/1760020392?i=1760020520&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/ed/38/cfed38e2-0b72-89c0-4c17-6486bf57c5f2/8721093578468.png/100x100bb.jpg"
+  },
+  {
+   "title": "Wisps Movement",
+   "artist": "Lüma-G",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/eb/97/8beb977b-554b-1b1c-bbb7-92fa50e9e223/mzaf_8163044010635089773.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/wisps-movement/6771501985?i=6771501989&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/70/f5/b870f547-a589-6014-02fd-40e8792f1468/823375190578_Cover.jpg/100x100bb.jpg"
   },
   {
    "title": "An Ode to Our Night",
@@ -459,31 +466,17 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/87/68/bb/8768bb73-da03-19a2-fdeb-52d8306aa083/cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "seasick (Azo Remix)",
-   "artist": "Lüma-G & piaconcept",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/28/b9/b3/28b9b3c1-b7bf-cd76-6f81-4b829aa5637f/mzaf_10888064689459692587.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/seasick-azo-remix/1731830822?i=1731831387&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f6/e8/10/f6e810c8-1473-07f2-b0f3-693b32ddccf1/cover.jpg/100x100bb.jpg"
+   "title": "Trip To Eclipse",
+   "artist": "Byron Yeates & Spray",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/76/c5/dd76c53c-d85f-4f9c-dcd0-b4e78ee57b9c/mzaf_14542925856644954672.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/trip-to-eclipse/1751332116?i=1751332122&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/9e/91/aa9e91ce-1468-6e59-9be4-6da548c729aa/0821555210481_cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "Cauldron of Chaos",
-   "artist": "Byron Yeates",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/5a/4d/7e/5a4d7e6b-08ec-ad00-d4c4-d58097a65dc4/mzaf_17146518000639317202.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/cauldron-of-chaos/1683022713?i=1683022717&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d1/e9/21/d1e9210c-8214-c7df-0b13-11eb9d6c7a0c/0603051916315_cover.jpg/100x100bb.jpg"
-  },
-  {
-   "title": "Homo Erotic",
-   "artist": "CHERIII & Julie Desire",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/5b/e5/ab5be569-49e8-2f1e-5d26-9d4c9e337490/mzaf_16513397907760550859.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/homo-erotic/1828223164?i=1828223166&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ec/d5/e7/ecd5e787-91e8-2a42-2da7-b760fcac18f0/4251804174381_3000.jpg/100x100bb.jpg"
-  },
-  {
-   "title": "Deep Sea Scrolling",
+   "title": "Fleeting Cities",
    "artist": "Lüma-G",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/e1/bc/d9e1bc52-d533-5080-9f43-024f019ee64e/mzaf_8127927813118647869.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/deep-sea-scrolling/6771501985?i=6771501992&uo=4",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/19/d6/4719d6cc-a02e-1846-a2e9-49bbbe42d7b2/mzaf_11241868170471248221.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/fleeting-cities/6771501985?i=6771501994&uo=4",
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/70/f5/b870f547-a589-6014-02fd-40e8792f1468/823375190578_Cover.jpg/100x100bb.jpg"
   }
  ],
@@ -621,25 +614,25 @@
  ],
  "Organïk NYE": [
   {
-   "title": "Kick Drum Talk",
-   "artist": "Restricted & Anderex",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/06/d1/6606d154-c12f-0341-4c77-db328ab44b23/mzaf_9118407451659796964.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/kick-drum-talk/6772126779?i=6772126782&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/16/0c/f1160c22-5456-d129-bfff-d6d1ed9b191d/10835.jpg/100x100bb.jpg"
+   "title": "Rabbit Hole",
+   "artist": "Anderex",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/92/aa/4892aa7f-7b26-c358-7c86-ef080da17ebe/mzaf_1959996815452422089.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/rabbit-hole/1800446601?i=1800446823&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/72/cc/b072cc4b-b642-08c3-7c1b-7cb8855e6a19/4032989317912_3000.jpg/100x100bb.jpg"
   },
   {
-   "title": "On Fire (Mixed)",
-   "artist": "So Juice & Fantasm",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fe/65/0d/fe650df0-2171-e2b7-1ae6-87f434e30fab/mzaf_4342833575908487055.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/on-fire-mixed/1815089101?i=1815089390&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fb/e3/06/fbe3060b-d57d-a121-eb69-58fe6c21a783/735.jpg/100x100bb.jpg"
+   "title": "DOOMSDAY (So Juice Remix)",
+   "artist": "DEEZL & So Juice",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/9b/41/9a9b413a-3df8-3d1c-ab1c-ca5da3d045ca/mzaf_13048156790873058057.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/doomsday-so-juice-remix/1798189447?i=1798190271&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bf/93/e7/bf93e7c5-3f71-7634-614f-0b79f632b476/4032989317721_3000.jpg/100x100bb.jpg"
   },
   {
-   "title": "Lose You",
-   "artist": "CARAVEL & Uphoria",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2e/eb/12/2eeb122b-b9af-761f-568e-cca2e4ce8a67/mzaf_6722701714332104473.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/lose-you/1894328993?i=1894328994&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9b/c7/76/9bc7768a-31d7-4cf5-f6ff-893441c55026/cover.jpg/100x100bb.jpg"
+   "title": "Adrenaline Assault",
+   "artist": "CARAVEL & Køzløv",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/34/0e/7d340e94-da62-7420-e003-007e3d4b6155/mzaf_5187919769091657430.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/adrenaline-assault/1784305738?i=1784305741&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/ca/22/a0ca220d-730b-556c-8b70-a0b0bb8c813d/cover.jpg/100x100bb.jpg"
   },
   {
    "title": "Groove & Hard",
@@ -649,28 +642,21 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f3/4e/35/f34e352e-9181-3351-6aa9-fafd021d160d/cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "See Me Coming",
-   "artist": "Nico Moreno & Samuel Moriero",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/19/77/3e19771a-8d46-6096-328a-61d072ca7416/mzaf_1564454655861356711.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/see-me-coming/1846169435?i=1846169436&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fb/a8/85/fba88535-5abf-1efe-674e-99500abe6017/cover.jpg/100x100bb.jpg"
+   "title": "Morning Rave",
+   "artist": "OMAKS & Vortek's",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/e3/7e/58e37e56-383c-5d97-952e-ac2ddd1bd8c7/mzaf_9122949217524123725.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/morning-rave/1804119561?i=1804119565&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/ad/53/57ad531f-15cd-2b57-852d-8af5e84e882d/cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "DIE HARD",
-   "artist": "TODIEFOR, Vald, Vladimir Cauchemar, Creeds, Vortek's, RDØ, LESSSS, William Luck, NØNAME & SCHLASS",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/b7/f4/45b7f42a-2b0e-3b0e-d1c0-53f1e1acf2e1/mzaf_14942111646525509253.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/die-hard/6783869483?i=6783869505&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/a7/8b/a5a78bb4-994a-663a-38df-afd19e0ca82a/196874552605.jpg/100x100bb.jpg"
+   "title": "RISE UP",
+   "artist": "Samuel Moriero",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/cd/49/80cd4992-88a4-b27c-89d5-048f4bf2ec72/mzaf_7859099987168770235.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/rise-up/6777061747?i=6777061748&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/eb/5e/faeb5e5e-c51b-8c78-109b-58f0127b84e7/cover.jpg/100x100bb.jpg"
   }
  ],
  "Illusion NYE XXL Rave": [
-  {
-   "title": "Push Up (Main Edit)",
-   "artist": "Creeds",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/43/23/dc4323cc-8024-0ffd-0238-e25b7c5abc42/mzaf_9651076539927199890.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/push-up-main-edit/1680204390?i=1680204651&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b7/90/1c/b7901c84-5649-9f53-c249-0f53f1eb365c/196871033183.jpg/100x100bb.jpg"
-  },
   {
    "title": "Acid Revolution",
    "artist": "Anxhela",
@@ -679,32 +665,39 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/18/b6/89/18b689a3-5f17-4307-a23c-d7a0f3fd151e/cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "POLSKA JUMPSTYLE",
-   "artist": "Mr. Polska, Natte Visstick & Vieze Asbak",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/87/96/df8796fb-743b-5482-d6d3-73e36d7efb3e/mzaf_16672717913025103669.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/polska-jumpstyle/6826300762?i=6826300763&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/16/ae/62/16ae6269-2c17-04a4-ffd2-4ed8dc728982/8721191921388.png/100x100bb.jpg"
+   "title": "FULL POWER",
+   "artist": "Creeds & Gonzi",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/dc/c5/3bdcc5bb-5675-63cb-9ded-db6f6fb586b2/mzaf_2086571297482005968.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/full-power/1841599938?i=1841599939&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/9b/bd/2f9bbd49-02f8-62a0-f386-ba42f9454091/cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "IT vs NL",
-   "artist": "The Purge & Dikke Baap",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3f/d0/4b/3fd04b1c-a7dd-4740-d0f9-a6cd78658511/mzaf_13595590452251460048.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/it-vs-nl/1793946555?i=1793946557&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/76/34/a57634be-e7ef-018a-db09-4752e88119cf/artwork.jpg/100x100bb.jpg"
+   "title": "Zandstorm",
+   "artist": "Vieze Asbak",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/48/15/684815b7-58bf-5d09-f34f-d359fafb1dea/mzaf_1816483972535757467.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/zandstorm/1714500238?i=1714500249&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/32/50/68/32506805-98ae-b76f-7381-2bb01cebff34/d03303d5-9e56-4fcf-aad5-5677c3e2c9ea.jpg/100x100bb.jpg"
   },
   {
-   "title": "COMPORTEMENT A RISQUE",
-   "artist": "TODIEFOR, Creeds & THÉA",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/66/3f/7b663fa0-ab4b-e40c-fc6d-009c36a01f63/mzaf_15670607925029778666.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/comportement-a-risque/6783869483?i=6783869493&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/a7/8b/a5a78bb4-994a-663a-38df-afd19e0ca82a/196874552605.jpg/100x100bb.jpg"
+   "title": "BASSLINE DOMINATION",
+   "artist": "Dikke Baap & BLURREDMOVEMENT",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/20/00/5f200047-feeb-8cf0-88d7-4c435f30a7bc/mzaf_9628108949951659820.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/bassline-domination/1795548322?i=1795548323&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/82/28/3082281d-764a-8d39-0b0f-836d52209ae9/c9700ddf-e230-4f8e-ba2d-3c4446ae3447.jpg/100x100bb.jpg"
   },
   {
-   "title": "Straight into Your Face",
-   "artist": "Alignment & Anxhela",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/3b/ae/ae/3baeae5d-b656-f8c9-94af-3b2e12a03d6b/mzaf_12152251807346224588.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/straight-into-your-face/1653088044?i=1653088045&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/83/48/e1/8348e174-df19-ada2-0d70-30f688c4a687/8790001379213.png/100x100bb.jpg"
+   "title": "Skydweller",
+   "artist": "Vieze Asbak & Hades",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d9/5a/abd95ae7-cc9e-cb6c-9255-2fdd492bdbc1/mzaf_12120075619527842895.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/skydweller/1730749301?i=1730749302&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d1/bf/7b/d1bf7b63-5227-f274-4ef2-262c00a2fa0a/51949731-e33e-4dfc-a5c4-6ceeee45db07.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "ACID PLAAT",
+   "artist": "Krabi & Dikke Baap",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/53/ac/ea/53acea07-d57a-ac63-ae83-10344635d295/mzaf_16350351514972979814.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/acid-plaat/1632546365?i=1632546674&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e5/00/e6/e500e628-d703-b7fa-9509-ace6aaa62fe5/8b99b3dd-47ce-428b-ad76-dcb9f1c9d6fd.jpg/100x100bb.jpg"
   }
  ],
  "Khaos NYE II": [
@@ -797,18 +790,11 @@
  ],
  "Minuit Pile": [
   {
-   "title": "I Can Feel",
+   "title": "Piano In Trance",
    "artist": "Etienne Nogues",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/21/d0/b8/21d0b87b-5cc0-fb7d-beca-bc07be25dd3f/mzaf_6205372199242571021.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/i-can-feel/1681049115?i=1681049375&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/62/ff/95/62ff95e7-4191-32d0-7e43-81c524a8fdfd/3701478194549_cover.jpg/100x100bb.jpg"
-  },
-  {
-   "title": "Taste Of Your Love",
-   "artist": "2VINE & NEØKHIN",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e2/23/af/e223afe6-f185-25a2-3a18-32b3315f0216/mzaf_12800073082352591237.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/taste-of-your-love/1895145601?i=6763064536&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/5f/1f/a65f1fa4-990a-a32e-5fb0-8a44d4cd878b/3667007233892_cover.jpg/100x100bb.jpg"
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/46/10/35/46103568-aed0-eae6-8bff-1456b71d2a11/mzaf_14855964265859949173.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/piano-in-trance/1628917724?i=1628917726&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/21/de/f6/21def6ee-0dcf-0b30-9dfb-8a32e2be3bd6/artwork.jpg/100x100bb.jpg"
   },
   {
    "title": "Ant Head 157 BPM (Zebulon Remix)",
@@ -818,25 +804,25 @@
    "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/87/67/47876749-35bc-2b40-ca5d-cb624ba5a58f/cover.jpg/100x100bb.jpg"
   },
   {
-   "title": "Not a Doll",
-   "artist": "Himeji",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/87/48/938748d2-7506-5b34-726e-f27f3f44b843/mzaf_5811332088957532256.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/not-a-doll/1836946600?i=1836946604&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/17/1e/32171eec-a4d6-a40e-6443-8fc3982917cf/3663729382610_cover.jpg/100x100bb.jpg"
-  },
-  {
-   "title": "Piano In Trance",
+   "title": "Virtual Racing",
    "artist": "Etienne Nogues",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/46/10/35/46103568-aed0-eae6-8bff-1456b71d2a11/mzaf_14855964265859949173.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/piano-in-trance/1628917724?i=1628917726&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/21/de/f6/21def6ee-0dcf-0b30-9dfb-8a32e2be3bd6/artwork.jpg/100x100bb.jpg"
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/47/b9/c0/47b9c094-c3e4-5794-2be7-b4f726311d9b/mzaf_5332240844209533802.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/virtual-racing/1654804017?i=1654804019&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8f/6b/4f/8f6b4fd3-e30d-5f92-bb62-c0a6d403d38b/artwork.jpg/100x100bb.jpg"
   },
   {
-   "title": "Avenir - Dans le club (2VINE Remix)",
-   "artist": "2VINE",
-   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/8c/ff/dd8cff2f-4956-a050-46d7-d21b37a455f8/mzaf_5199039519568115857.plus.aac.p.m4a",
-   "link": "https://music.apple.com/fr/album/avenir-dans-le-club-2vine-remix/1882751012?i=1882751016&uo=4",
-   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/72/f4/4972f4f0-ddf4-bdde-fec0-268f714fbb8d/3667007223619_cover.jpg/100x100bb.jpg"
+   "title": "Modular 2001",
+   "artist": "Dee Lali",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/98/32/d798322c-e8d6-312c-c13f-115d64219c90/mzaf_6574323924103440570.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/modular-2001/6769010079?i=6769010085&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/27/2a/81272ad7-a2b8-3b24-02da-c47843f189e7/cover.jpg/100x100bb.jpg"
+  },
+  {
+   "title": "Dance Delight",
+   "artist": "Himeji",
+   "p": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/16/de/ef/16deef27-5524-b3b5-af95-4d9d87b8def6/mzaf_11912814446975641087.plus.aac.p.m4a",
+   "link": "https://music.apple.com/fr/album/dance-delight/1803682342?i=1803682344&uo=4",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/0a/4d/f80a4d4f-1449-5714-c7e7-631c6163570c/859703166656_cover.jpg/100x100bb.jpg"
   }
  ],
  "Club Cadillac × Particles": [
